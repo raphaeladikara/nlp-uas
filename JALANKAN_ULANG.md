@@ -1,7 +1,9 @@
-# Menjalankan ulang pipeline setelah review 3 lapis selesai
+# Menjalankan ulang pipeline
 
-Semua hasil model sekarang **sementara**, karena label manusia masih dari review 1 orang. Setelah kelima anggota
-mengisi `labeling/review/3lapis/tugas_<Nama>.csv`, jalankan langkah berikut dari folder `UAS/` (venv di `../.venv`).
+Review 3 lapis, pelabelan terarah, dan semua model sudah selesai (status akhir 25 Nov 2026), jadi semua angka di
+`data/` dan notebook sudah final. Langkah di bawah hanya perlu kalau ada label yang diubah atau ingin mereproduksi hasil.
+Jalankan dari folder root repo, setelah `pip install -r requirements.txt` (dan `requirements-gpu.txt` untuk model
+transformer di luar Kaggle).
 
 1. Selesaikan sisa review: buka `labeling/review/3lapis/lengkapi_3lapis.html` di browser (dibuat ulang dengan
    `python labeling/review/buat_html_lengkapi.py`), isi tab suara, diskusi, dan buzzer, klik **Unduh hasil**, lalu
@@ -68,14 +70,27 @@ Untuk menambah teks positif asli dari teks cadangan, ikuti `labeling/terarah/REA
 `data/05_final/augmentasi_terarah.csv` terbentuk, ulangi langkah 4 sampai 7 di atas. Notebook 02 sampai 04 otomatis
 menambah varian augmentasi "jalur B + terarah".
 
-## Laporan progress format paper
+## Model untuk prediksi teks baru
 
-Dibangun dari `Format UAS FP Paper (1).docx`:
+Setelah notebook 02 selesai (atau kalau dataset final berubah), latih ulang model prediksi:
+
+```
+python prediksi/latih_tfidf.py --cek   # preprocessing prediksi/prepro.py harus sama dengan notebook 02
+python prediksi/latih_tfidf.py --cv    # harus keluar macro-F1 sekitar 0,603 (sama dengan notebook 02)
+python prediksi/latih_tfidf.py         # simpan models/tfidf_logreg.joblib
+python prediksi/predict.py "teks komentar" --judul "judul unggahan"
+```
+
+## Paper
+
+Versi final laporan disunting langsung di Google Docs. Tabel dan grafik paper bisa dibangun ulang dari data dengan:
 
 ```
 python laporan/paper/hitung_prf.py
 python laporan/paper/gambar_paper.py
-python laporan/paper/buat_paper.py
 ```
 
-Hasilnya `Laporan Progress UAS NLP - Kelompok J (Format Paper).docx`.
+`laporan/paper/buat_paper.py` membangun versi awal paper dari `Format UAS FP Paper (1).docx`, dan
+`laporan/paper/revisi_paper.py <docx_sumber> <docx_hasil>` dipakai untuk revisi 25 Nov
+(`Laporan UAS NLP - Kelompok J (Format Paper, Revisi 25 Nov).docx`). Versi laporan sebelumnya ada di
+`_arsip_versi_lama/laporan/`.

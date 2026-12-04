@@ -7,6 +7,10 @@ kaggle.json
 # Bisa dibuat ulang dengan skrip di scraping/. Log scraping tetap disimpan.
 data/01_raw/*.json
 
+# Model hasil prediksi/latih_tfidf.py (dibuat ulang sekitar 1 menit) dan venv lokal
+models/
+.venv/
+
 # File sementara
 __pycache__/
 .ipynb_checkpoints/

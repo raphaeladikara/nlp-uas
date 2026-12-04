@@ -1,0 +1,20 @@
+# Dependensi lokal (CPU): scraping, filter, labeling, notebook 01, 02, 05, 06, prediksi TF-IDF, dan laporan.
+# Install: python -m venv .venv && .venv\Scripts\activate && pip install -r requirements.txt
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+scipy>=1.11
+matplotlib>=3.8
+emoji>=2.10
+PySastrawi>=1.2
+joblib>=1.3
+requests>=2.31
+python-dotenv>=1.0
+python-docx>=1.1
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.0
+
+# Dependensi GPU (dipakai di Kaggle T4): notebook 03 dan 04, back-translation, dan prediksi IndoBERT.
+# Kaggle sudah menyediakan torch dan transformers, jadi baris di bawah hanya perlu untuk menjalankan di mesin sendiri.
+# Install: pip install -r requirements.txt -r requirements-gpu.txt

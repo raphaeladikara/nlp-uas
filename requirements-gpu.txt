@@ -1,0 +1,5 @@
+# Model transformer (IndoBERT, IndoBERTweet, XLM-R), embedding + BiLSTM, back-translation MarianMT, dan prediksi IndoBERT.
+torch>=2.1
+transformers>=4.40
+sentencepiece>=0.1.99
+sacremoses>=0.1
