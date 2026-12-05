@@ -8,19 +8,20 @@ pra, puncak, sampai pasca kejadian.
 
 | Folder / file | Isi |
 |---|---|
+| `dokumen/` | Semua laporan, per tahap: `1_progress (16 Nov)` (laporan progress + presentasi), `2_draft_paper (24-25 Nov)` (draft paper bernomor urut, nomor 4 adalah versi yang dinilai dosen), `3_final (5 Des)` (paper final .docx dan .pdf), `template` (format paper dari dosen). |
 | `scraping/` | Skrip pengambilan data X, Instagram, YouTube, TikTok (Apify + YouTube API). Key dibaca dari `.env`, tidak ikut di repo. |
 | `filtering/`, `notebooks/01_filter_data.ipynb` | Filter relevansi, duplikat, dan kandidat buzzer. Semua kandidat dibaca manual. |
 | `labeling/` | Codebook, batch pelabelan 3 anotator AI, halaman review HTML, hasil review manusia 3 lapis, pelabelan terarah. |
 | `augmentasi/` | Back-translation (MarianMT di Kaggle) untuk kelas positif. |
 | `notebooks/` | 01 filter, 02 preprocessing + baseline TF-IDF, 03 transformer (Kaggle), 04 embedding + BiLSTM (Kaggle), 05 perbandingan + analisis kesalahan, 06 analisis sentimen. Notebook dibangun dari `notebooks/_build/*.py`; kernel Kaggle ada di `notebooks/_kaggle/`. |
-| `data/` | Data per tahap (`00_pilot` sampai `09_perbandingan`). `data/05_final/` berisi dataset final. |
+| `data/` | Data per tahap (`00_pilot` sampai `10_tuning`). `data/05_final/` berisi dataset final. |
 | `figures/` | Semua grafik notebook dan paper. |
-| `laporan/` | Skrip pembangun laporan dan paper (`laporan/paper/buat_paper.py`). |
+| `laporan/` | Skrip pembangun laporan dan paper. Paper final: `laporan/paper/gambar_final.py` lalu `laporan/paper/buat_paper_final.py`. Skrip lain (`buat_laporan.py`, `paper/buat_paper.py`, `paper/revisi_paper.py`) hanya untuk draft lama. |
 | `resources/` | Kamus slang, stopword, leksikon InSet. |
 | `dokumentasi_data.md` | Dokumentasi lengkap pipeline data. |
 | `JALANKAN_ULANG.md` | Urutan menjalankan ulang pipeline. |
 | `catatan_bias_sampel.md` | Catatan bias sampel dan sampel kontrol YouTube/TikTok. |
-| `_arsip_versi_lama/` | Versi lama (model biner IndoBERTweet, paper sebelum revisi 24 Nov). |
+| `_arsip_versi_lama/` | Versi lama model IndoBERTweet biner (16 Nov). |
 
 Data mentah `data/01_raw/*.json` (108 MB, berisi profil akun publik) sengaja tidak diunggah. File itu bisa dibuat ulang
 dengan skrip di `scraping/`, dan semua tahap setelahnya (`02_csv` dst.) sudah ada di repo.
@@ -55,6 +56,8 @@ dengan skrip di `scraping/`, dan semua tahap setelahnya (`02_csv` dst.) sudah ad
 | 22 Nov | Review 3 lapis selesai (kappa 0,286), dataset final 3.329 teks (84 positif). Notebook 05 dan laporan revisi dibuat. Learning curve belum jenuh, jadi disiapkan pelabelan terarah (300 teks). |
 | 23 Nov | Pelabelan AI terarah selesai. XLM-R run pertama selesai. |
 | 24 Nov | Review tim untuk data terarah digabung (kappa 0,260, 35 positif dari 300, 32 dipakai sebagai augmentasi latih). Paper format UAS disusun ulang. |
+| 25 Nov | Tim mengedit paper di Google Docs, 11 poin review diterapkan (draft 3 dan 4). |
+| 5 Des | Revisi dari masukan dosen: hyperparameter tuning IndoBERT di Kaggle (`data/10_tuning/`), EDA, analisis kesalahan, 44 referensi. Paper final di `dokumen/3_final (5 Des)/`. |
 
 ## Hasil utama (macro-F1, 3 kelas, rata-rata fold)
 

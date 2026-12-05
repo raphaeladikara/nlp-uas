@@ -2,7 +2,7 @@
 
 Pakai : python laporan/buat_laporan.py
 Input : Laporan Progress UAS NLP - Kelompok J.docx (bagian 1 dan 2 dipakai ulang), data hasil pipeline, figures/
-Output: Laporan UAS NLP - Kelompok J (Revisi).docx
+Output: dokumen/2_draft_paper (24-25 Nov)/Laporan Panjang Pipeline dan Model (24 Nov).docx (versi lama, tidak dipakai lagi)
 
 Bagian 1 (gambaran umum) dan 2 (scraping) diambil dari laporan progress, hanya tabel alur dan istilah yang
 diperbarui. Mulai bagian 3 ditulis ulang karena pipeline-nya berubah setelah konsultasi dosen.
@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from isi_laporan import ISI, TABEL_ALUR, ISTILAH_BARU  # noqa: E402
 
 SRC = ROOT / "Laporan Progress UAS NLP - Kelompok J.docx"
-OUT = ROOT / "Laporan UAS NLP - Kelompok J (Revisi).docx"
+OUT = ROOT / "dokumen" / "2_draft_paper (24-25 Nov)" / "Laporan Panjang Pipeline dan Model (24 Nov).docx"
 
 d = docx.Document(SRC)
 body = d.element.body

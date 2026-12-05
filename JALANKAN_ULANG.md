@@ -68,14 +68,16 @@ Untuk menambah teks positif asli dari teks cadangan, ikuti `labeling/terarah/REA
 `data/05_final/augmentasi_terarah.csv` terbentuk, ulangi langkah 4 sampai 7 di atas. Notebook 02 sampai 04 otomatis
 menambah varian augmentasi "jalur B + terarah".
 
-## Laporan progress format paper
+## Paper final (5 Des)
 
-Dibangun dari `Format UAS FP Paper (1).docx`:
+Dibangun dari `dokumen/template/Format UAS FP Paper.docx`. Tabel hasil tuning dibaca dari `data/10_tuning/` (output kernel Kaggle `uas-nlp-raffi-indobert-tuning`):
 
 ```
+kaggle kernels output raphaeladikara/uas-nlp-raffi-indobert-tuning -p data/10_tuning
 python laporan/paper/hitung_prf.py
 python laporan/paper/gambar_paper.py
-python laporan/paper/buat_paper.py
+python laporan/paper/gambar_final.py
+python laporan/paper/buat_paper_final.py
 ```
 
-Hasilnya `Laporan Progress UAS NLP - Kelompok J (Format Paper).docx`.
+Hasilnya `dokumen/3_final (5 Des)/Paper UAS NLP - Kelompok J (Final).docx`. PDF-nya diekspor dari Word.

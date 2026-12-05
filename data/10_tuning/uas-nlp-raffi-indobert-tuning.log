@@ -1,0 +1,88 @@
+[{"stream_name":"stderr","time":6.050817402,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.050853008,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.845264515,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.845294152,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.845298916,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.845308511,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.40365426,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.403684045,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.403689241,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.403693152,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":35.492401605,"data":"data dari: /kaggle/input/datasets/raphaeladikara/uas-nlp-raffi-v2 | device: cuda Tesla T4\n"}
+,{"stream_name":"stdout","time":35.730283352,"data":"data utama: (3329, 18) {'negatif': 2206, 'netral': 1039, 'positif': 84}\n"}
+,{"stream_name":"stdout","time":35.730356745,"data":"augmentasi: {'jalur_b': 42, 'terarah': 32}\n"}
+,{"stream_name":"stdout","time":35.730366637,"data":"grid: [(2e-05, 16), (1e-05, 16), (1e-05, 32), (2e-05, 32), (3e-05, 16), (3e-05, 32), (5e-05, 16), (5e-05, 32)]\n"}
+,{"stream_name":"stderr","time":36.399833156,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":36.399874702,"data":"\n"}
+,{"stream_name":"stderr","time":36.399879744,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":310.815141424,"data":"lr 2e-05 batch 16 fold 0: val 0.730 (epoch 8), uji macro-F1 0.637, F1 positif 0.345\n"}
+,{"stream_name":"stdout","time":583.703472577,"data":"lr 2e-05 batch 16 fold 1: val 0.650 (epoch 6), uji macro-F1 0.590, F1 positif 0.200\n"}
+,{"stream_name":"stdout","time":855.680979773,"data":"lr 2e-05 batch 16 fold 2: val 0.597 (epoch 10), uji macro-F1 0.583, F1 positif 0.240\n"}
+,{"stream_name":"stdout","time":1121.686975457,"data":"lr 2e-05 batch 16 fold 3: val 0.633 (epoch 6), uji macro-F1 0.645, F1 positif 0.462\n"}
+,{"stream_name":"stdout","time":1390.439161785,"data":"lr 2e-05 batch 16 fold 4: val 0.651 (epoch 8), uji macro-F1 0.603, F1 positif 0.316\n"}
+,{"stream_name":"stdout","time":1390.440006343,"data":"  selesai 1352 detik\n"}
+,{"stream_name":"stdout","time":1654.268752213,"data":"lr 1e-05 batch 16 fold 0: val 0.672 (epoch 2), uji macro-F1 0.566, F1 positif 0.250\n"}
+,{"stream_name":"stdout","time":1927.599367925,"data":"lr 1e-05 batch 16 fold 1: val 0.603 (epoch 8), uji macro-F1 0.607, F1 positif 0.276\n"}
+,{"stream_name":"stdout","time":2200.415276198,"data":"lr 1e-05 batch 16 fold 2: val 0.589 (epoch 8), uji macro-F1 0.581, F1 positif 0.250\n"}
+,{"stream_name":"stdout","time":2468.172455216,"data":"lr 1e-05 batch 16 fold 3: val 0.609 (epoch 9), uji macro-F1 0.606, F1 positif 0.296\n"}
+,{"stream_name":"stdout","time":2737.755399257,"data":"lr 1e-05 batch 16 fold 4: val 0.564 (epoch 9), uji macro-F1 0.619, F1 positif 0.303\n"}
+,{"stream_name":"stdout","time":2737.756216328,"data":"  selesai 1347 detik\n"}
+,{"stream_name":"stdout","time":2988.099091246,"data":"lr 1e-05 batch 32 fold 0: val 0.680 (epoch 10), uji macro-F1 0.610, F1 positif 0.303\n"}
+,{"stream_name":"stdout","time":3251.315309214,"data":"lr 1e-05 batch 32 fold 1: val 0.592 (epoch 9), uji macro-F1 0.604, F1 positif 0.258\n"}
+,{"stream_name":"stdout","time":3511.661093872,"data":"lr 1e-05 batch 32 fold 2: val 0.563 (epoch 9), uji macro-F1 0.597, F1 positif 0.276\n"}
+,{"stream_name":"stdout","time":3763.369931087,"data":"lr 1e-05 batch 32 fold 3: val 0.610 (epoch 7), uji macro-F1 0.599, F1 positif 0.312\n"}
+,{"stream_name":"stdout","time":4020.415789541,"data":"lr 1e-05 batch 32 fold 4: val 0.548 (epoch 9), uji macro-F1 0.628, F1 positif 0.368\n"}
+,{"stream_name":"stdout","time":4020.416647773,"data":"  selesai 1283 detik\n"}
+,{"stream_name":"stdout","time":4269.76487379,"data":"lr 2e-05 batch 32 fold 0: val 0.693 (epoch 7), uji macro-F1 0.651, F1 positif 0.387\n"}
+,{"stream_name":"stdout","time":4531.165996503,"data":"lr 2e-05 batch 32 fold 1: val 0.630 (epoch 8), uji macro-F1 0.640, F1 positif 0.357\n"}
+,{"stream_name":"stdout","time":4790.460179644,"data":"lr 2e-05 batch 32 fold 2: val 0.556 (epoch 10), uji macro-F1 0.602, F1 positif 0.296\n"}
+,{"stream_name":"stdout","time":5041.432635101,"data":"lr 2e-05 batch 32 fold 3: val 0.618 (epoch 9), uji macro-F1 0.592, F1 positif 0.286\n"}
+,{"stream_name":"stdout","time":5296.055442532,"data":"lr 2e-05 batch 32 fold 4: val 0.563 (epoch 10), uji macro-F1 0.618, F1 positif 0.316\n"}
+,{"stream_name":"stdout","time":5296.056366309,"data":"  selesai 1276 detik\n"}
+,{"stream_name":"stdout","time":5559.715028403,"data":"lr 3e-05 batch 16 fold 0: val 0.700 (epoch 9), uji macro-F1 0.659, F1 positif 0.414\n"}
+,{"stream_name":"stdout","time":5830.320729744,"data":"lr 3e-05 batch 16 fold 1: val 0.627 (epoch 2), uji macro-F1 0.597, F1 positif 0.267\n"}
+,{"stream_name":"stdout","time":6100.357282628,"data":"lr 3e-05 batch 16 fold 2: val 0.611 (epoch 5), uji macro-F1 0.580, F1 positif 0.261\n"}
+,{"stream_name":"stdout","time":6364.638787501,"data":"lr 3e-05 batch 16 fold 3: val 0.663 (epoch 6), uji macro-F1 0.687, F1 positif 0.538\n"}
+,{"stream_name":"stdout","time":6631.726076843,"data":"lr 3e-05 batch 16 fold 4: val 0.633 (epoch 5), uji macro-F1 0.615, F1 positif 0.345\n"}
+,{"stream_name":"stdout","time":6631.72687061,"data":"  selesai 1336 detik\n"}
+,{"stream_name":"stdout","time":6878.819110377,"data":"lr 3e-05 batch 32 fold 0: val 0.688 (epoch 7), uji macro-F1 0.619, F1 positif 0.303\n"}
+,{"stream_name":"stdout","time":7139.362398091,"data":"lr 3e-05 batch 32 fold 1: val 0.647 (epoch 6), uji macro-F1 0.567, F1 positif 0.148\n"}
+,{"stream_name":"stdout","time":7396.867653825,"data":"lr 3e-05 batch 32 fold 2: val 0.577 (epoch 6), uji macro-F1 0.581, F1 positif 0.250\n"}
+,{"stream_name":"stdout","time":7646.075106031,"data":"lr 3e-05 batch 32 fold 3: val 0.621 (epoch 6), uji macro-F1 0.646, F1 positif 0.444\n"}
+,{"stream_name":"stdout","time":7900.755157466,"data":"lr 3e-05 batch 32 fold 4: val 0.650 (epoch 7), uji macro-F1 0.608, F1 positif 0.345\n"}
+,{"stream_name":"stdout","time":7900.756034502,"data":"  selesai 1269 detik\n"}
+,{"stream_name":"stdout","time":8163.831967571,"data":"lr 5e-05 batch 16 fold 0: val 0.758 (epoch 8), uji macro-F1 0.678, F1 positif 0.486\n"}
+,{"stream_name":"stdout","time":8436.049363747,"data":"lr 5e-05 batch 16 fold 1: val 0.669 (epoch 8), uji macro-F1 0.578, F1 positif 0.190\n"}
+,{"stream_name":"stdout","time":8705.786630066,"data":"lr 5e-05 batch 16 fold 2: val 0.575 (epoch 4), uji macro-F1 0.585, F1 positif 0.250\n"}
+,{"stream_name":"stdout","time":8970.646556424,"data":"lr 5e-05 batch 16 fold 3: val 0.728 (epoch 5), uji macro-F1 0.620, F1 positif 0.417\n"}
+,{"stream_name":"stdout","time":9237.869897669,"data":"lr 5e-05 batch 16 fold 4: val 0.682 (epoch 8), uji macro-F1 0.614, F1 positif 0.312\n"}
+,{"stream_name":"stdout","time":9237.870720101,"data":"  selesai 1337 detik\n"}
+,{"stream_name":"stdout","time":9484.658746423,"data":"lr 5e-05 batch 32 fold 0: val 0.665 (epoch 3), uji macro-F1 0.570, F1 positif 0.226\n"}
+,{"stream_name":"stdout","time":9745.441011959,"data":"lr 5e-05 batch 32 fold 1: val 0.604 (epoch 9), uji macro-F1 0.622, F1 positif 0.286\n"}
+,{"stream_name":"stdout","time":10003.40764052,"data":"lr 5e-05 batch 32 fold 2: val 0.578 (epoch 7), uji macro-F1 0.629, F1 positif 0.385\n"}
+,{"stream_name":"stdout","time":10252.537733447,"data":"lr 5e-05 batch 32 fold 3: val 0.659 (epoch 7), uji macro-F1 0.666, F1 positif 0.500\n"}
+,{"stream_name":"stdout","time":10506.698185293,"data":"lr 5e-05 batch 32 fold 4: val 0.711 (epoch 9), uji macro-F1 0.606, F1 positif 0.294\n"}
+,{"stream_name":"stdout","time":10506.699058103,"data":"  selesai 1269 detik\n"}
+,{"stream_name":"stdout","time":10506.785295601,"data":"               val_macro_f1  uji_macro_f1  sd_uji  uji_f1_positif  uji_ap_positif  epoch_terbaik\n"}
+,{"stream_name":"stdout","time":10506.785333705,"data":"lr      batch                                                                                   \n"}
+,{"stream_name":"stdout","time":10506.785342458,"data":"0.00005 16            0.682         0.615   0.040           0.331           0.357            6.6\n"}
+,{"stream_name":"stdout","time":10506.785347916,"data":"0.00002 16            0.652         0.612   0.028           0.312           0.331            7.6\n"}
+,{"stream_name":"stdout","time":10506.785353089,"data":"0.00003 16            0.647         0.628   0.044           0.365           0.359            5.4\n"}
+,{"stream_name":"stdout","time":10506.785358027,"data":"0.00005 32            0.643         0.619   0.035           0.338           0.346            7.0\n"}
+,{"stream_name":"stdout","time":10506.785364567,"data":"0.00003 32            0.636         0.604   0.031           0.298           0.321            6.4\n"}
+,{"stream_name":"stdout","time":10506.785371294,"data":"0.00002 32            0.612         0.621   0.025           0.328           0.333            8.8\n"}
+,{"stream_name":"stdout","time":10506.785376717,"data":"0.00001 16            0.607         0.596   0.022           0.275           0.338            7.2\n"}
+,{"stream_name":"stdout","time":10506.785382157,"data":"        32            0.599         0.608   0.013           0.304           0.340            8.8\n"}
+,{"stream_name":"stdout","time":10506.785387292,"data":"\n"}
+,{"stream_name":"stdout","time":10506.785391727,"data":"kombinasi terpilih (dari validasi): lr 5e-05, batch 16\n"}
+,{"stream_name":"stderr","time":10513.057282832,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10513.057346442,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10513.190433174,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10513.190459404,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":10513.900867641,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":10514.048998496,"data":"[NbConvertApp] Writing 676636 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":10516.497926683,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":10517.090108313,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":10517.090153584,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10517.090431892,"data":"[NbConvertApp] Writing 795456 bytes to __results__.html\n"}
+]

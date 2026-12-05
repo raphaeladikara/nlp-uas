@@ -1,7 +1,7 @@
 """Bangun laporan progress dalam format paper (Format UAS FP Paper (1).docx).
 
 Pakai : python laporan/paper/hitung_prf.py && python laporan/paper/gambar_paper.py && python laporan/paper/buat_paper.py
-Output: Laporan Progress UAS NLP - Kelompok J (Format Paper).docx
+Output: dokumen/2_draft_paper (24-25 Nov)/2. Draft Paper (24 Nov, setelah diedit tim).docx (versi lama, tidak dipakai lagi)
 """
 import copy
 import re
@@ -15,8 +15,8 @@ from docx.shared import Pt, Cm
 
 ROOT = Path(__file__).resolve().parents[2]
 D, FIG, O = ROOT / "data", ROOT / "figures", ROOT / "data" / "09_perbandingan"
-TEMPLATE = ROOT / "Format UAS FP Paper (1).docx"
-OUT = ROOT / "Laporan Progress UAS NLP - Kelompok J (Format Paper).docx"
+TEMPLATE = ROOT / "dokumen" / "template" / "Format UAS FP Paper.docx"
+OUT = ROOT / "dokumen" / "2_draft_paper (24-25 Nov)" / "2. Draft Paper (24 Nov, setelah diedit tim).docx"
 
 d = docx.Document(TEMPLATE)
 body = d.element.body
