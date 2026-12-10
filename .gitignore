@@ -14,3 +14,9 @@ __pycache__/
 *.tmp
 .DS_Store
 Thumbs.db
+
+# Model final (476 MB) diunggah ke Kaggle: raphaeladikara/uas-nlp-raffi-model-final
+data/11_overfitting/model_final/model.safetensors
+
+# Salinan berkas pengumpulan (isinya sama dengan repo ini)
+pengumpulan/

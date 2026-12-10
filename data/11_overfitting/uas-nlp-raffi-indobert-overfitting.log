@@ -1,0 +1,76 @@
+[{"stream_name":"stderr","time":7.383624474,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.38367048,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.373307655,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.373357278,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.373362861,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.373366574,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.978215195,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.97824628,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.978252102,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.978256052,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":43.214009461,"data":"data dari: /kaggle/input/datasets/raphaeladikara/uas-nlp-raffi-v2 | device: cuda Tesla T4\n"}
+,{"stream_name":"stdout","time":43.710544768,"data":"data utama: (3329, 18) {'negatif': 2206, 'netral': 1039, 'positif': 84}\n"}
+,{"stream_name":"stdout","time":43.710582258,"data":"augmentasi: {'jalur_b': 42, 'terarah': 32}\n"}
+,{"stream_name":"stderr","time":44.114648182,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":44.114676718,"data":"\n"}
+,{"stream_name":"stderr","time":44.114680498,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":317.48059297,"data":"dasar fold 0: 10 epoch | uji macro-F1 (pilih F1) 0.636, (pilih loss) 0.597\n"}
+,{"stream_name":"stdout","time":560.920581316,"data":"dasar fold 1: 9 epoch | uji macro-F1 (pilih F1) 0.577, (pilih loss) 0.582\n"}
+,{"stream_name":"stdout","time":776.458580427,"data":"dasar fold 2: 8 epoch | uji macro-F1 (pilih F1) 0.578, (pilih loss) 0.549\n"}
+,{"stream_name":"stdout","time":988.203876187,"data":"dasar fold 3: 8 epoch | uji macro-F1 (pilih F1) 0.646, (pilih loss) 0.485\n"}
+,{"stream_name":"stdout","time":1176.679983037,"data":"dasar fold 4: 7 epoch | uji macro-F1 (pilih F1) 0.599, (pilih loss) 0.571\n"}
+,{"stream_name":"stdout","time":1176.680805668,"data":"  selesai 1132 detik\n"}
+,{"stream_name":"stdout","time":1439.022289441,"data":"regularisasi fold 0: 10 epoch | uji macro-F1 (pilih F1) 0.638, (pilih loss) 0.551\n"}
+,{"stream_name":"stdout","time":1656.431174719,"data":"regularisasi fold 1: 8 epoch | uji macro-F1 (pilih F1) 0.594, (pilih loss) 0.574\n"}
+,{"stream_name":"stdout","time":1846.6820647,"data":"regularisasi fold 2: 7 epoch | uji macro-F1 (pilih F1) 0.598, (pilih loss) 0.562\n"}
+,{"stream_name":"stdout","time":2110.616870546,"data":"regularisasi fold 3: 10 epoch | uji macro-F1 (pilih F1) 0.658, (pilih loss) 0.437\n"}
+,{"stream_name":"stdout","time":2299.115388677,"data":"regularisasi fold 4: 7 epoch | uji macro-F1 (pilih F1) 0.575, (pilih loss) 0.542\n"}
+,{"stream_name":"stdout","time":2299.116226887,"data":"  selesai 1122 detik\n"}
+,{"stream_name":"stdout","time":2564.600201469,"data":"label_smoothing fold 0: 10 epoch | uji macro-F1 (pilih F1) 0.644, (pilih loss) 0.564\n"}
+,{"stream_name":"stdout","time":2836.513988814,"data":"label_smoothing fold 1: 10 epoch | uji macro-F1 (pilih F1) 0.609, (pilih loss) 0.587\n"}
+,{"stream_name":"stdout","time":3107.790859268,"data":"label_smoothing fold 2: 10 epoch | uji macro-F1 (pilih F1) 0.582, (pilih loss) 0.486\n"}
+,{"stream_name":"stdout","time":3374.071821344,"data":"label_smoothing fold 3: 10 epoch | uji macro-F1 (pilih F1) 0.642, (pilih loss) 0.548\n"}
+,{"stream_name":"stdout","time":3616.565877219,"data":"label_smoothing fold 4: 9 epoch | uji macro-F1 (pilih F1) 0.614, (pilih loss) 0.614\n"}
+,{"stream_name":"stdout","time":3616.566785567,"data":"  selesai 1317 detik\n"}
+,{"stream_name":"stdout","time":3776.918201521,"data":"llrd fold 0: 6 epoch | uji macro-F1 (pilih F1) 0.570, (pilih loss) 0.581\n"}
+,{"stream_name":"stdout","time":4047.544780765,"data":"llrd fold 1: 10 epoch | uji macro-F1 (pilih F1) 0.632, (pilih loss) 0.579\n"}
+,{"stream_name":"stdout","time":4185.213650165,"data":"llrd fold 2: 5 epoch | uji macro-F1 (pilih F1) 0.598, (pilih loss) 0.598\n"}
+,{"stream_name":"stdout","time":4319.803835172,"data":"llrd fold 3: 5 epoch | uji macro-F1 (pilih F1) 0.563, (pilih loss) 0.430\n"}
+,{"stream_name":"stdout","time":4508.519865091,"data":"llrd fold 4: 7 epoch | uji macro-F1 (pilih F1) 0.618, (pilih loss) 0.584\n"}
+,{"stream_name":"stdout","time":4508.520760513,"data":"  selesai 892 detik\n"}
+,{"stream_name":"stdout","time":4774.310817274,"data":"gabungan fold 0: 10 epoch | uji macro-F1 (pilih F1) 0.571, (pilih loss) 0.602\n"}
+,{"stream_name":"stdout","time":5047.033479779,"data":"gabungan fold 1: 10 epoch | uji macro-F1 (pilih F1) 0.589, (pilih loss) 0.579\n"}
+,{"stream_name":"stdout","time":5238.533003981,"data":"gabungan fold 2: 7 epoch | uji macro-F1 (pilih F1) 0.575, (pilih loss) 0.575\n"}
+,{"stream_name":"stdout","time":5506.003732978,"data":"gabungan fold 3: 10 epoch | uji macro-F1 (pilih F1) 0.609, (pilih loss) 0.600\n"}
+,{"stream_name":"stdout","time":5696.497607335,"data":"gabungan fold 4: 7 epoch | uji macro-F1 (pilih F1) 0.578, (pilih loss) 0.578\n"}
+,{"stream_name":"stdout","time":5696.498525067,"data":"  selesai 1188 detik\n"}
+,{"stream_name":"stdout","time":5696.579938818,"data":"         konfig pilih_epoch  val_macro_f1  val_loss  uji_macro_f1  sd_uji  uji_f1_positif  uji_ap_positif  uji_ece  epoch_dipakai  epoch_dijalankan  celah_loss\n"}
+,{"stream_name":"stdout","time":5696.579959778,"data":"          dasar          f1         0.654     1.524         0.607   0.032           0.298           0.322    0.178            5.6               8.4       1.160\n"}
+,{"stream_name":"stdout","time":5696.579965547,"data":"          dasar        loss         0.556     0.760         0.557   0.044           0.267           0.347    0.079            2.2               8.4       1.160\n"}
+,{"stream_name":"stdout","time":5696.579970209,"data":"       gabungan          f1         0.558     0.856         0.584   0.016           0.253           0.388    0.107            6.4               8.8       0.060\n"}
+,{"stream_name":"stdout","time":5696.579974772,"data":"       gabungan        loss         0.555     0.828         0.587   0.013           0.272           0.380    0.103            5.2               8.8       0.060\n"}
+,{"stream_name":"stdout","time":5696.579979167,"data":"label_smoothing          f1         0.639     0.910         0.618   0.026           0.300           0.302    0.141            7.8               9.8       0.106\n"}
+,{"stream_name":"stdout","time":5696.580000022,"data":"label_smoothing        loss         0.566     0.820         0.560   0.048           0.234           0.368    0.122            3.2               9.8       0.106\n"}
+,{"stream_name":"stdout","time":5696.580002926,"data":"           llrd          f1         0.597     1.017         0.596   0.030           0.314           0.318    0.077            3.8               6.6       0.589\n"}
+,{"stream_name":"stdout","time":5696.580005488,"data":"           llrd        loss         0.540     0.758         0.555   0.070           0.273           0.344    0.067            2.2               6.6       0.589\n"}
+,{"stream_name":"stdout","time":5696.58000786,"data":"   regularisasi          f1         0.615     1.386         0.613   0.034           0.307           0.348    0.151            6.2               8.4       1.074\n"}
+,{"stream_name":"stdout","time":5696.580010263,"data":"   regularisasi        loss         0.541     0.776         0.533   0.055           0.240           0.325    0.077            2.0               8.4       1.074\n"}
+,{"stream_name":"stdout","time":5697.708902117,"data":"konfigurasi final: dasar | pilih epoch: f1 | epoch: 6\n"}
+,{"stream_name":"stdout","time":5732.431380254,"data":"epoch 1 selesai\n"}
+,{"stream_name":"stdout","time":5766.642167361,"data":"epoch 2 selesai\n"}
+,{"stream_name":"stdout","time":5801.049914239,"data":"epoch 3 selesai\n"}
+,{"stream_name":"stdout","time":5835.510480818,"data":"epoch 4 selesai\n"}
+,{"stream_name":"stdout","time":5869.386520113,"data":"epoch 5 selesai\n"}
+,{"stream_name":"stdout","time":5903.552802582,"data":"epoch 6 selesai\n"}
+,{"stream_name":"stdout","time":5903.888772942,"data":"model disimpan ke /kaggle/working/model_final\n"}
+,{"stream_name":"stderr","time":5910.015321795,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5910.01535018,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5910.172178945,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5910.172219458,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5910.964367859,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5911.09663695,"data":"[NbConvertApp] Writing 588668 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5913.568208381,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5914.196864339,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":5914.196888202,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5914.197243837,"data":"[NbConvertApp] Writing 699593 bytes to __results__.html\n"}
+]

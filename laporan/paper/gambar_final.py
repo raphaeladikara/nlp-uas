@@ -142,3 +142,30 @@ if (T / "loss_per_epoch.csv").exists() and (T / "tuning_ringkas.csv").exists():
     plt.close(fig)
     print("grafik loss dibuat")
 print("gambar selesai")
+
+# Grafik penanganan overfitting (kalau hasil kernel overfitting sudah diunduh)
+O = D / "11_overfitting"
+if (O / "loss_per_epoch.csv").exists():
+    L = pd.read_csv(O / "loss_per_epoch.csv")
+    m = L.groupby(["konfig", "epoch"])[["train_loss", "val_loss", "val_macro_f1"]].mean()
+    gaya = {"dasar": ("#64748b", "dasar"), "regularisasi": ("#1d4ed8", "weight decay + dropout"),
+            "label_smoothing": ("#ea580c", "label smoothing"), "llrd": ("#7c3aed", "layer-wise LR decay"),
+            "gabungan": ("#15803d", "gabungan")}
+    fig, axs = plt.subplots(1, 2, figsize=(9, 3.3))
+    for k, (w, nama) in gaya.items():
+        g = m.loc[k]
+        axs[0].plot(g.index, g.val_loss, color=w, lw=2 if k in ("dasar", "label_smoothing") else 1.3,
+                    marker="o", ms=3, label=nama)
+        axs[1].plot(g.index, g.val_macro_f1, color=w, lw=2 if k in ("dasar", "label_smoothing") else 1.3,
+                    marker="o", ms=3, label=nama)
+    axs[0].set(xlabel="epoch", ylabel="validation loss", title="(a) Validation loss per epoch")
+    axs[1].set(xlabel="epoch", ylabel="macro-F1 validasi", title="(b) Macro-F1 validasi per epoch")
+    axs[0].legend(fontsize=7, frameon=False)
+    axs[0].yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: koma(v, 1)))
+    axs[1].yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: koma(v, 2)))
+    for a_ in axs:
+        a_.set_xticks(range(1, 11))
+    fig.tight_layout()
+    fig.savefig(FIG / "f13_overfitting.png", dpi=200)
+    plt.close(fig)
+    print("grafik overfitting dibuat")

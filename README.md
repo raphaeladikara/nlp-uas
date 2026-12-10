@@ -14,7 +14,8 @@ pra, puncak, sampai pasca kejadian.
 | `labeling/` | Codebook, batch pelabelan 3 anotator AI, halaman review HTML, hasil review manusia 3 lapis, pelabelan terarah. |
 | `augmentasi/` | Back-translation (MarianMT di Kaggle) untuk kelas positif. |
 | `notebooks/` | 01 filter, 02 preprocessing + baseline TF-IDF, 03 transformer (Kaggle), 04 embedding + BiLSTM (Kaggle), 05 perbandingan + analisis kesalahan, 06 analisis sentimen. Notebook dibangun dari `notebooks/_build/*.py`; kernel Kaggle ada di `notebooks/_kaggle/`. |
-| `data/` | Data per tahap (`00_pilot` sampai `10_tuning`). `data/05_final/` berisi dataset final. |
+| `data/` | Data per tahap (`00_pilot` sampai `11_overfitting`). `data/05_final/` berisi dataset final. Bobot model final ada di Kaggle (`raphaeladikara/uas-nlp-raffi-model-final`). |
+| `demo/` | `demo_prediksi.py` dan `contoh_uji.csv` untuk demo inferensi model final. |
 | `figures/` | Semua grafik notebook dan paper. |
 | `laporan/` | Skrip pembangun laporan dan paper. Paper final: `laporan/paper/gambar_final.py` lalu `laporan/paper/buat_paper_final.py`. Skrip lain (`buat_laporan.py`, `paper/buat_paper.py`, `paper/revisi_paper.py`) hanya untuk draft lama. |
 | `resources/` | Kamus slang, stopword, leksikon InSet. |
